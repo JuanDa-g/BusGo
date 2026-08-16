@@ -1,0 +1,189 @@
+.busmap-wrapper { display: flex; flex-direction: column; align-items: center; gap: 20px; }
+
+.busmap-stats { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; justify-content: center; }
+.busmap-stat { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; color: var(--text-muted); }
+.busmap-stat-dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+.dot-disponible  { background: var(--seat-available); box-shadow: 0 0 6px var(--seat-available); }
+.dot-ocupado     { background: var(--seat-occupied);  box-shadow: 0 0 6px var(--seat-occupied);  }
+.dot-seleccionado{ background: var(--seat-selected);  box-shadow: 0 0 6px var(--seat-selected);  }
+
+.bus-figure {
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 40px 40px 24px 24px;
+  padding: 0; width: 340px; overflow: hidden;
+  box-shadow: var(--shadow-lg), 0 0 40px rgba(18, 70, 115, 0.06);
+  position: relative;
+}
+
+.bus-cab {
+  background: linear-gradient(180deg, #124673 0%, #0E3659 100%);
+  border-bottom: 2px solid var(--border);
+  padding: 16px 24px 14px;
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  border-radius: 38px 38px 0 0; position: relative;
+}
+
+.bus-windshield {
+  width: 200px; height: 60px;
+  background: linear-gradient(180deg, rgba(41,118,166,0.3), rgba(41,118,166,0.1));
+  border: 1.5px solid rgba(41,118,166,0.5);
+  border-radius: 14px 14px 6px 6px; position: relative;
+}
+
+.bus-windshield::after {
+  content: ''; position: absolute; top: 8px; left: 12px;
+  width: 30%; height: 4px; background: rgba(255,255,255,0.25); border-radius: 2px;
+}
+
+.bus-driver { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+
+.bus-driver-seat {
+  width: 44px; height: 44px; background: rgba(255,255,255,0.15);
+  border: 1.5px solid rgba(255,255,255,0.2); border-radius: 10px 10px 6px 6px;
+  display: flex; align-items: center; justify-content: center; font-size: 22px;
+}
+
+.bus-driver-label {
+  font-size: 10px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.8px; color: rgba(255,255,255,0.6);
+}
+
+.bus-door-indicator {
+  position: absolute; right: 16px; top: 50%;
+  transform: translateY(-50%); font-size: 18px; opacity: 0.6;
+  color: rgba(255, 255, 255, 0.971); pointer-events: none;
+}
+
+.bus-divider {
+  background: var(--surface-2);
+  border-top: 1px dashed var(--border);
+  border-bottom: 1px dashed var(--border);
+  padding: 5px 0; text-align: center;
+}
+
+.bus-divider span {
+  font-size: 9px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 2px; color: var(--text-faint);
+}
+
+.bus-seats {
+  padding: 12px 20px 16px; background: var(--surface);
+  display: flex; flex-direction: column; gap: 6px;
+}
+
+.bus-cols-header {
+  display: grid; grid-template-columns: 28px 28px 20px 28px 28px;
+  gap: 4px; padding: 0 0 4px 28px;
+}
+
+.bus-cols-header span {
+  text-align: center; font-size: 10px; font-weight: 700;
+  color: var(--text-faint); text-transform: uppercase; letter-spacing: 0.5px;
+}
+
+.col-pasillo { width: 20px; }
+.bus-row { display: flex; align-items: center; gap: 4px; }
+
+.bus-row-num {
+  width: 20px; font-size: 10px; font-weight: 600;
+  color: var(--text-faint); text-align: right; flex-shrink: 0; margin-right: 4px;
+}
+
+.bus-aisle { width: 20px; flex-shrink: 0; }
+
+.asiento {
+  width: 42px; height: 42px; border-radius: 8px 8px 5px 5px;
+  border: 1.5px solid transparent; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; cursor: pointer;
+  transition: all 0.18s ease; position: relative; flex-shrink: 0;
+  font-family: inherit; padding: 0;
+}
+
+.asiento-num { font-size: 11px; font-weight: 700; line-height: 1; }
+
+.asiento-dot {
+  position: absolute; bottom: 3px; width: 5px; height: 5px;
+  border-radius: 50%; background: var(--seat-selected);
+}
+
+.asiento-disponible {
+  background: var(--seat-available-bg);
+  border-color: rgba(22, 163, 74, 0.4); color: var(--seat-available);
+}
+
+.asiento-disponible:hover {
+  background: var(--seat-available); color: white;
+  border-color: var(--seat-available); transform: scale(1.12);
+  box-shadow: 0 0 14px rgba(22, 163, 74, 0.5); z-index: 2;
+}
+
+.asiento-disponible:hover .asiento-num { font-weight: 800; }
+
+.asiento-ocupado {
+  background: var(--seat-occupied-bg);
+  border-color: rgba(220, 38, 38, 0.3); color: rgba(220, 38, 38, 0.5);
+  cursor: not-allowed; opacity: 0.7;
+}
+
+.asiento-seleccionado {
+  background: var(--seat-selected-bg); border-color: var(--seat-selected);
+  color: var(--seat-selected); box-shadow: 0 0 16px rgba(217, 119, 6, 0.4);
+  animation: glowPulse 2s ease infinite;
+}
+
+.asiento-placeholder {
+  background: var(--surface-2); border-color: var(--border);
+  color: var(--text-faint); opacity: 0.4; cursor: default;
+}
+
+.bus-back {
+  background: var(--surface-2); border-top: 2px solid var(--border);
+  padding: 8px 0; text-align: center; border-radius: 0 0 22px 22px;
+}
+
+.bus-back span {
+  font-size: 9px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 2px; color: var(--text-faint);
+}
+
+.busmap-legend {
+  display: flex; align-items: flex-start; gap: 8px;
+  max-width: 340px; font-size: 12px; color: var(--text-muted);
+  line-height: 1.5; text-align: center;
+}
+
+.busmap-legend svg { flex-shrink: 0; margin-top: 2px; color: var(--text-faint); }
+.legend-available { color: var(--seat-available); font-weight: 600; }
+.legend-occupied  { color: var(--seat-occupied);  font-weight: 600; }
+
+/* Banner: máximo de asientos alcanzado */
+.busmap-max-banner {
+  display: flex; align-items: center; gap: 8px;
+  background: rgba(217, 119, 6, 0.1); border: 1px solid rgba(217, 119, 6, 0.35);
+  border-radius: var(--radius-sm); padding: 8px 14px;
+  font-size: 12px; font-weight: 500; color: var(--seat-selected);
+  max-width: 340px; text-align: left; line-height: 1.4;
+  animation: fadeIn 0.25s ease;
+}
+.busmap-max-banner svg { flex-shrink: 0; }
+
+/* Asiento bloqueado (máximo alcanzado, no ocupado, no seleccionado) */
+.asiento-bloqueado {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+.asiento-bloqueado:hover {
+  transform: none !important;
+  background: var(--seat-available-bg) !important;
+  box-shadow: none !important;
+  border-color: rgba(22, 163, 74, 0.4) !important;
+  color: var(--seat-available) !important;
+}
+
+@media (max-width: 480px) {
+  .bus-figure { width: 300px; }
+  .asiento { width: 36px; height: 36px; }
+  .asiento-num { font-size: 10px; }
+  .bus-cols-header { grid-template-columns: 24px 24px 20px 24px 24px; padding-left: 24px; }
+}
