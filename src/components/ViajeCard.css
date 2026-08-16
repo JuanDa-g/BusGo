@@ -87,8 +87,83 @@
   animation: pulse 2s ease infinite;
 }
 
-@media (max-width: 600px) {
-  .viaje-card-footer { flex-direction: column; align-items: stretch; }
-  .viaje-btn-seleccionar { width: 100%; justify-content: center; }
-  .viaje-ciudad-nombre { font-size: 15px; }
+@media (max-width: 768px) {
+  .viaje-card {
+    padding: 18px !important;
+    gap: 12px;
+  }
+
+  .viaje-ciudad-nombre {
+    font-size: 16px;
+  }
+
+  .viaje-card-meta {
+    gap: 10px;
+    padding: 10px 0;
+  }
+
+  .viaje-meta-item {
+    font-size: 12px;
+  }
+
+  .viaje-precio {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .viaje-card {
+    padding: 14px !important;
+  }
+
+  .viaje-card-ruta {
+    gap: 8px;
+  }
+
+  .viaje-ciudad-nombre {
+    font-size: 14px;
+  }
+
+  .viaje-ciudad-label {
+    font-size: 10px;
+  }
+
+  .viaje-arrow-icon {
+    width: 24px;
+    height: 24px;
+    padding: 3px;
+  }
+
+  .viaje-card-meta {
+    gap: 8px;
+    padding: 8px 0;
+    font-size: 11px;
+  }
+
+  .viaje-meta-placa {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .viaje-card-footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .viaje-btn-seleccionar {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .viaje-precio {
+    font-size: 18px;
+  }
+
+  .viaje-card-alert {
+    font-size: 11px;
+    padding: 3px 8px;
+    top: 8px;
+    right: 8px;
+  }
 }

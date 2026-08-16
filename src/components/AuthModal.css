@@ -245,3 +245,54 @@
 .auth-success .btn {
   margin-top: 0.5rem;
 }
+
+/* Responsive — Tablet */
+@media (max-width: 768px) {
+  .auth-box {
+    max-width: 380px;
+    padding: 1.5rem;
+  }
+
+  .auth-title {
+    font-size: 1.15rem;
+  }
+}
+
+/* Responsive — Small phones */
+@media (max-width: 480px) {
+  .auth-overlay {
+    padding: 0;
+    align-items: flex-end;
+  }
+
+  .auth-box {
+    max-width: 100%;
+    border-radius: 20px 20px 0 0;
+    padding: 1.5rem 1.25rem;
+  }
+
+  .auth-title {
+    font-size: 1.1rem;
+  }
+
+  .auth-subtitle {
+    font-size: 0.78rem;
+  }
+
+  .auth-input {
+    padding: 0.6rem 0.8rem;
+    font-size: 0.85rem;
+  }
+
+  .auth-tab {
+    padding: 0.45rem;
+    font-size: 0.75rem;
+  }
+
+  .auth-icon-wrap {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+  }
+}
+

@@ -265,20 +265,131 @@
   border-radius: var(--radius-md);
 }
 
-/* Responsive */
+/* Responsive — Tablet */
 @media (max-width: 768px) {
+  .viajes-container {
+    min-height: calc(100vh - 56px);
+  }
+
   .asientos-layout {
     grid-template-columns: 1fr;
     justify-items: center;
+    gap: 20px;
   }
 
   .asientos-info-panel {
     position: static;
     width: 100%;
     max-width: 340px;
+    order: 2;
+  }
+
+  .viajes-lista-wrapper {
+    padding: 20px 0;
+    gap: 20px;
   }
 
   .viajes-lista-header {
     flex-direction: column;
+    gap: 12px;
+  }
+
+  .viajes-lista-titulo h2 {
+    font-size: 20px;
+  }
+
+  .asientos-wrapper {
+    padding: 20px 0;
+    gap: 20px;
+  }
+
+  .asientos-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .asientos-titulo h2 {
+    font-size: 20px;
+  }
+
+  .viajes-empty {
+    padding: 40px 16px;
+  }
+
+  .viajes-empty h3 {
+    font-size: 18px;
+  }
+}
+
+/* Responsive — Small phones */
+@media (max-width: 400px) {
+  .viajes-lista-titulo h2 {
+    font-size: 17px;
+    letter-spacing: -0.3px;
+  }
+
+  .viajes-lista-sub {
+    font-size: 12px;
+  }
+
+  .asientos-titulo h2 {
+    font-size: 18px;
+  }
+
+  .asientos-ruta-sub {
+    font-size: 12px;
+  }
+
+  .asientos-max-hint {
+    font-size: 11px;
+  }
+
+  .asientos-info-panel {
+    max-width: 100%;
+  }
+
+  .asientos-panel-title {
+    font-size: 14px;
+  }
+
+  .asientos-panel-detail {
+    font-size: 13px;
+  }
+
+  .asientos-precio-valor {
+    font-size: 18px;
+  }
+
+  .asientos-precio-total {
+    font-size: 20px;
+  }
+
+  .asientos-btn-reservar {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .asientos-hint {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .viajes-empty {
+    padding: 32px 12px;
+    gap: 12px;
+  }
+
+  .viajes-empty h3 {
+    font-size: 16px;
+  }
+
+  .viajes-empty p {
+    font-size: 13px;
+  }
+
+  .btn-back {
+    padding: 6px 12px;
+    font-size: 12px;
   }
 }

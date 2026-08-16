@@ -235,26 +235,110 @@
   font-weight: 500;
 }
 
-/* Responsive */
+/* Responsive — Tablet */
 @media (max-width: 768px) {
   .buscador-container {
     padding: 24px 0 16px;
     gap: 24px;
   }
 
+  .buscador-hero-title {
+    font-size: clamp(24px, 6vw, 36px);
+  }
+
+  .buscador-hero-subtitle {
+    font-size: 14px;
+    max-width: 320px;
+  }
+
   .buscador-card {
     padding: 20px 16px;
+    border-radius: var(--radius-md);
   }
 
   .buscador-fields {
     grid-template-columns: 1fr;
+    gap: 14px;
   }
 
   .buscador-swap-btn {
-    display: none;
+    align-self: center;
+    transform: rotate(90deg);
+    margin: -4px 0;
+  }
+
+  .buscador-swap-btn:hover {
+    transform: rotate(270deg);
+  }
+
+  .buscador-btn-buscar {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .buscador-field-fecha {
+    min-width: unset;
   }
 
   .buscador-stats {
     gap: 24px;
+  }
+
+  .buscador-stat-num {
+    font-size: 24px;
+  }
+}
+
+/* Responsive — Small phones */
+@media (max-width: 400px) {
+  .buscador-container {
+    padding: 16px 0 12px;
+    gap: 20px;
+  }
+
+  .buscador-hero-badge {
+    font-size: 12px;
+    padding: 5px 12px;
+  }
+
+  .buscador-hero-title {
+    font-size: 22px;
+    letter-spacing: -0.5px;
+  }
+
+  .buscador-hero-subtitle {
+    font-size: 13px;
+  }
+
+  .buscador-card {
+    padding: 16px 12px;
+  }
+
+  .buscador-select {
+    font-size: 13px;
+    padding: 10px 14px;
+  }
+
+  .buscador-input-fecha {
+    font-size: 13px;
+    padding: 10px 14px;
+  }
+
+  .buscador-btn-buscar {
+    padding: 12px 16px;
+    font-size: 13px;
+    height: 44px;
+  }
+
+  .buscador-stats {
+    gap: 16px;
+  }
+
+  .buscador-stat-num {
+    font-size: 20px;
+  }
+
+  .buscador-stat-label {
+    font-size: 11px;
   }
 }

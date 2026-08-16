@@ -181,9 +181,108 @@
   color: var(--seat-available) !important;
 }
 
-@media (max-width: 480px) {
-  .bus-figure { width: 300px; }
-  .asiento { width: 36px; height: 36px; }
-  .asiento-num { font-size: 10px; }
-  .bus-cols-header { grid-template-columns: 24px 24px 20px 24px 24px; padding-left: 24px; }
+@media (max-width: 768px) {
+  .busmap-stats {
+    gap: 16px;
+  }
+
+  .busmap-stat {
+    font-size: 12px;
+  }
+
+  .bus-figure {
+    width: 310px;
+  }
+
+  .busmap-legend {
+    max-width: 310px;
+    font-size: 11px;
+  }
+
+  .busmap-max-banner {
+    max-width: 310px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 400px) {
+  .bus-figure {
+    width: 280px;
+  }
+
+  .bus-cab {
+    padding: 12px 18px 10px;
+  }
+
+  .bus-windshield {
+    width: 170px;
+    height: 50px;
+  }
+
+  .bus-driver-seat {
+    width: 38px;
+    height: 38px;
+  }
+
+  .asiento {
+    width: 34px;
+    height: 34px;
+    border-radius: 6px 6px 4px 4px;
+  }
+
+  .asiento-num {
+    font-size: 9px;
+  }
+
+  .bus-cols-header {
+    grid-template-columns: 22px 22px 16px 22px 22px;
+    padding-left: 22px;
+    gap: 3px;
+  }
+
+  .bus-cols-header span {
+    font-size: 9px;
+  }
+
+  .bus-row {
+    gap: 3px;
+  }
+
+  .bus-row-num {
+    width: 18px;
+    font-size: 9px;
+  }
+
+  .bus-aisle {
+    width: 16px;
+  }
+
+  .bus-seats {
+    padding: 10px 14px 14px;
+  }
+
+  .busmap-stats {
+    gap: 12px;
+  }
+
+  .busmap-stat {
+    font-size: 11px;
+    gap: 6px;
+  }
+
+  .busmap-stat-dot {
+    width: 10px;
+    height: 10px;
+  }
+
+  .busmap-legend {
+    max-width: 280px;
+    font-size: 11px;
+  }
+
+  .busmap-max-banner {
+    max-width: 280px;
+    font-size: 11px;
+    padding: 6px 10px;
+  }
 }

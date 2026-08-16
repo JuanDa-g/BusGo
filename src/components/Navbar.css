@@ -226,15 +226,31 @@
   background: rgba(239, 68, 68, 0.1);
 }
 
-/* Responsive */
+/* Responsive — Tablet */
 @media (max-width: 768px) {
   .navbar {
     padding: 0 16px;
-    height: 60px;
+    height: 56px;
+    gap: 8px;
+  }
+
+  .navbar-logo {
+    min-width: auto;
+    gap: 8px;
+  }
+
+  .navbar-logo-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
   }
 
   .navbar-logo-text {
-    font-size: 18px;
+    font-size: 17px;
+  }
+
+  .navbar-steps {
+    max-width: 320px;
   }
 
   .navbar-step-label {
@@ -244,6 +260,12 @@
   .navbar-step {
     padding: 6px 8px;
     gap: 0;
+  }
+
+  .navbar-step-num {
+    width: 22px;
+    height: 22px;
+    font-size: 11px;
   }
 
   .navbar-step-line {
@@ -259,11 +281,48 @@
     min-width: auto;
   }
 
+  .navbar-actions {
+    min-width: auto;
+    gap: 6px;
+  }
+
   .navbar-user-email {
     display: none;
   }
 
   .navbar-user {
     padding: 4px;
+  }
+}
+
+/* Responsive — Small phones */
+@media (max-width: 400px) {
+  .navbar {
+    padding: 0 10px;
+    height: 52px;
+    gap: 6px;
+  }
+
+  .navbar-logo-text {
+    display: none;
+  }
+
+  .navbar-logo-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .navbar-step-num {
+    width: 20px;
+    height: 20px;
+    font-size: 10px;
+  }
+
+  .navbar-step-line {
+    width: 14px;
+  }
+
+  .navbar-step {
+    padding: 4px 6px;
   }
 }

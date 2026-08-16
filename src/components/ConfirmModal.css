@@ -109,8 +109,68 @@
   font-size: 16px; font-weight: 600; color: var(--primary);
 }
 
+@media (max-width: 768px) {
+  .modal-box {
+    padding: 22px 18px;
+    max-width: 420px;
+    border-radius: var(--radius-lg);
+  }
+
+  .modal-title {
+    font-size: 18px;
+  }
+
+  .modal-ciudad-nombre {
+    font-size: 15px;
+  }
+}
+
 @media (max-width: 480px) {
-  .modal-box { padding: 20px 16px; }
-  .modal-actions { flex-direction: column; }
-  .modal-actions .btn { width: 100%; justify-content: center; }
+  .modal-overlay {
+    padding: 12px;
+    align-items: flex-end;
+  }
+
+  .modal-box {
+    padding: 20px 14px;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    max-width: 100%;
+  }
+
+  .modal-title {
+    font-size: 17px;
+  }
+
+  .modal-resumen {
+    padding: 14px;
+  }
+
+  .modal-ciudad-nombre {
+    font-size: 14px;
+  }
+
+  .modal-detail-item {
+    font-size: 13px;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+  }
+
+  .modal-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .modal-exito-title {
+    font-size: 20px;
+  }
+
+  .modal-exito-msg {
+    font-size: 14px;
+  }
+
+  .modal-precio-total {
+    font-size: 18px;
+  }
 }
